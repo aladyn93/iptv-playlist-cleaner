@@ -38,10 +38,10 @@ A lightweight, multi-threaded Python script that validates IPTV `.m3u` playlists
 
 2. When prompted, paste the URL of your `.m3u` playlist (or the path to a local `.m3u` file) and press **Enter**:
    ```text
-   Introdu URL-ul listei .m3u (sau calea către fișierul local): https://example.com/playlist.m3u
+   Enter the .m3u playlist URL (or local file path): https://example.com/playlist.m3u
    ```
 
-3. Wait for the script to finish checking all channels. Once complete, the cleaned playlist will be saved in the same directory as `lista_functionala.m3u`.
+3. Wait for the script to finish checking all channels. Once complete, the cleaned playlist will be saved in the same directory as `working_playlist.m3u`.
 
 ## Configuration
 
