@@ -21,7 +21,7 @@ A lightweight, multi-threaded Python script that validates IPTV `.m3u` playlists
 1. Clone this repository or download the script:
    ```bash
    git clone https://github.com/aladyn93/iptv-playlist-cleaner.git
-   cd your-repo-name
+   cd iptv-playlist-cleaner
    ```
 
 2. Install the required dependency:
