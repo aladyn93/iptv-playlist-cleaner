@@ -33,7 +33,7 @@ A lightweight, multi-threaded Python script that validates IPTV `.m3u` playlists
 
 1. Run the script from your terminal or command prompt:
    ```bash
-   python verifica_iptv.py
+   python iptv.py
    ```
 
 2. When prompted, paste the URL of your `.m3u` playlist (or the path to a local `.m3u` file) and press **Enter**:
